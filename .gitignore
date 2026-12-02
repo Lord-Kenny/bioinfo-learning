@@ -4,3 +4,4 @@ data/
 *.bam
 *.tsv
 read_stats.csv
+*.db
